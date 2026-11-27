@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SoundMetrics – Sent 1986 | 80s Synthwave</title>
+<meta name="description" content="SoundMetrics – a synthwave transmission from 1986. Retro 80s music, cassette stories and neon nights. Listen on YouTube.">
+<meta property="og:title" content="SoundMetrics – Sent 1986">
+<meta property="og:description" content="A synthwave transmission from 1986. Listen on YouTube.">
+<meta property="og:image" content="https://soundmetricsfm.github.io/assets/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b0618">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#">Sound<span>Metrics</span></a>
+  <nav>
+    <a href="#watch">Watch</a>
+    <a href="#story" class="hide-s">Story</a>
+    <a href="#follow">Follow</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <img class="logo" src="assets/logo.jpg" alt="SoundMetrics logo – neon retrowave sun with palms" width="800" height="800">
+    <div class="kicker">◉ Receiving · Sent 1986</div>
+    <h1>Synthwave transmissions<br>from a summer that never ended.</h1>
+    <p class="lead">Every track is a tape somebody recorded in 1986 – and the signal is still reaching us. Tune in, turn it up, drift away.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://www.youtube.com/@soundmetrics?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe on YouTube</a>
+      <a class="btn" href="#watch">Latest transmission</a>
+    </div>
+  </div>
+
+  <section id="watch">
+    <div class="label">Latest transmission</div>
+    <h2>First Snow (The Signal Arrived)</h2>
+    <div class="video" id="yt">
+      <img src="assets/latest.jpg" alt="Snowy alpine village at dusk, a woman in an 80s ski jacket holds up a cassette" loading="lazy">
+      <button type="button" onclick="loadVideo()" aria-label="Load video from YouTube">
+        <span class="play"></span>
+        <strong>Play video</strong>
+        <small>When you click, the video loads from YouTube (Google). Your IP address is transmitted to YouTube. See our <a href="datenschutz.html" onclick="event.stopPropagation()">privacy policy</a>.</small>
+      </button>
+    </div>
+    <p class="vtitle"><a href="https://www.youtube.com/watch?v=LjWusyNkkzg" target="_blank" rel="noopener">Watch on YouTube →</a></p>
+  </section>
+
+  <section id="story">
+    <div class="story">
+      <div>
+        <div class="label">The story</div>
+        <h2>Sent 1986</h2>
+        <p class="muted">Somewhere, someone pressed record. A stack of cassettes, each with a handwritten title, each one a moment: a radio on a summer night, an overpass glowing in the rain, the first snow falling on a receiver in the mountains.</p>
+        <p class="muted" style="margin-top:12px">Nobody knows exactly where the tapes came from. We just keep receiving them – and playing them for you, one transmission at a time.</p>
+        <div class="cta" style="justify-content:flex-start">
+          <a class="btn" href="https://www.youtube.com/@soundmetrics/playlists" target="_blank" rel="noopener">Follow the full story</a>
+        </div>
+      </div>
+      <div class="cassette" aria-hidden="true">
+        <div class="lbl">Sent 1986 – keep this one<div class="reels"><i></i><i></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="follow">
+    <div class="label">Stay tuned</div>
+    <h2>Follow the signal</h2>
+    <div class="grid">
+      <a class="card" href="https://www.youtube.com/@soundmetrics" target="_blank" rel="noopener"><b>YouTube</b><span>@soundmetrics</span></a>
+      <a class="card" href="https://www.instagram.com/soundmetrics.fm/" target="_blank" rel="noopener"><b>Instagram</b><span>@soundmetrics.fm</span></a>
+      <div class="card soon"><b>Spotify &amp; streaming</b><span>coming soon</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="y">2026</span> SoundMetrics® · Synthwave from 1986</p>
+  <p style="margin-top:8px"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p>
+</footer>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+function loadVideo(){
+  var box=document.getElementById('yt');
+  box.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/LjWusyNkkzg?autoplay=1&rel=0" title="SoundMetrics – First Snow" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+}
+</script>
+</body>
+</html>
